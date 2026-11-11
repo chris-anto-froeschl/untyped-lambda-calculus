@@ -28,11 +28,13 @@ for the finite set of all atoms that occur in $M$, including binding
 occurrences, and $\free(M)$
 \lean{\CroleSrc/Named/Untyped/Basic.lean\#L49}
 for the finite set of atoms occurring free in $M$, and abbreviate
+% ist \nocc hier Standardnotation?
 \[
   a \nocc M \;\iff\; a \notin \occ(M)
   \qquad\text{and}\qquad
   a \fresh M \;\iff\; a \notin \free(M).
-\]
+\] % es liest sich, als ob hier [] Klammern im Paper erscheinen sollen, wegen
+   % Liste
 In the second case we say that $a$ is \emph{fresh} for $M$. Both
 notations extend to lists, so that $z \nocc a, b, M, M'$ means that $z$
 differs from $a$ and $b$ and occurs in neither $M$ nor $M'$.
@@ -47,7 +49,9 @@ that comes with a function $\freshatom$
 from finite sets of
 atoms to atoms such that $\freshatom(S) \notin S$. In particular
 $\Atoms$ is infinite, and an atom avoiding any given finite set can be
-computed.
+computed. % ich weiß, was gemeint ist, aber vllt. noch umformulieren, vllt:
+% ... and for every finite set it is possible to compute an atom which is not in
+% the set.
 
 Three operations act on the atoms of a term. The first is purely
 textual and is the one CSLib's default $\alpha$-equivalence is defined
